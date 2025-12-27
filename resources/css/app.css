@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes slideDown {
+    0% { transform: translate(-50%, -30px); opacity: 0; }
+    100% { transform: translate(-50%, 0); opacity: 1; }
+}
+
+.animate-slide-down {
+    animation: slideDown 0.5s ease-out;
+}
+
+
+/* Hilangkan scrollbar (khusus Chrome) */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+/* Hilangkan scrollbar (Firefox) */
+.scrollbar-hide {
+    scrollbar-width: none;
+}
+
+
